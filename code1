@@ -1,0 +1,3 @@
+mov AM 0
+print AM
+print 67
